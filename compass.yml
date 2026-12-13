@@ -1,0 +1,16 @@
+name: skip-bluetooth
+id: ari:cloud:compass:433f2c52-baf3-4040-bf96-3fd09bf998da:component/c10a88dc-15a4-484b-b7c7-f1c56f373c78/c31911d9-3736-43de-8923-25d37a7ed171
+description: Bluetooth support for Skip projects
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/MollisWare/skip-bluetooth
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
